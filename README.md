@@ -25,3 +25,6 @@ Los principios aplicados en la refactorización son:
 # Ejecución del proyecto
 
 Para compilar el proyecto:
+
+<img width="1919" height="1017" alt="image" src="https://github.com/user-attachments/assets/7234b8ba-d8ec-4b0c-953c-9d015f54e341" />
+
