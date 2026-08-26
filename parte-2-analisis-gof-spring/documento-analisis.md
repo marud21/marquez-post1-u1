@@ -1,7 +1,7 @@
 # Análisis de Patrones de Diseño GoF en Spring Framework
 
 **Nombre:** Diego Armando Marquez Rigaud
-**Código:** [completar código de estudiante]
+**Código:** 1152115
 **Curso:** Patrones de Diseño de Software
 **Unidad:** 1 — Fundamentos de Patrones de Diseño y Buenas Prácticas
 **Fecha:** 25 de agosto de 2026
